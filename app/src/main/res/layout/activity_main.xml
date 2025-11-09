@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    tools:ignore="SpeakableTextPresentCheck">
+
+ <RelativeLayout
+     android:id="@+id/zoomable_layout"
+     android:layout_width="match_parent"
+     android:layout_height="wrap_content"
+     >
+
+
+  <ImageView
+      android:id="@+id/image_view"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:scaleType="fitXY"
+      android:src="@drawable/finalimage" />
+
+  <ImageView
+      android:id="@+id/cse"
+      android:layout_width="127dp"
+      android:layout_height="76dp"
+      android:layout_alignParentStart="true"
+      android:layout_alignParentTop="true"
+      android:layout_alignParentEnd="true"
+      android:layout_marginStart="241dp"
+      android:layout_marginTop="180dp"
+      android:layout_marginEnd="42dp"
+      android:rotation="92"
+      android:rotationX="-17"
+      android:rotationY="6"
+      app:srcCompat="@drawable/baseline_location_on_24" />
+
+
+  <LinearLayout
+      android:id="@+id/youtube_container"
+      android:layout_width="304dp"
+      android:layout_height="wrap_content"
+      android:layout_alignParentStart="true"
+      android:layout_alignParentTop="true"
+      android:layout_alignParentEnd="true"
+      android:layout_marginStart="-50dp"
+      android:layout_marginTop="62dp"
+      android:layout_marginEnd="157dp"
+      android:layout_marginBottom="444dp"
+      android:gravity="center_horizontal"
+      android:orientation="horizontal"
+      android:rotation="90"
+      android:visibility="invisible">
+
+   <com.pierfrancescosoffritti.androidyoutubeplayer.core.player.views.YouTubePlayerView
+       android:id="@+id/youtube_player_view"
+       android:layout_width="274dp"
+       android:layout_height="135dp"
+       />
+
+
+  </LinearLayout>
+
+  <ImageView
+      android:id="@+id/Civil"
+      android:layout_width="127dp"
+      android:layout_height="76dp"
+      android:layout_alignParentStart="true"
+      android:layout_alignParentTop="true"
+      android:layout_alignParentEnd="true"
+      android:layout_marginStart="238dp"
+      android:layout_marginTop="322dp"
+      android:layout_marginEnd="26dp"
+      android:rotation="92"
+      android:rotationX="-21"
+      android:rotationY="-19"
+      app:srcCompat="@drawable/baseline_location_on_24" />
+
+
+  <LinearLayout
+      android:id="@+id/youtube_containercivil"
+      android:layout_width="290dp"
+      android:layout_height="131dp"
+      android:layout_below="@+id/Civil"
+      android:layout_alignParentStart="true"
+      android:layout_alignParentEnd="true"
+      android:layout_marginStart="12dp"
+      android:layout_marginTop="78dp"
+      android:layout_marginEnd="109dp"
+      android:gravity="center_horizontal"
+      android:orientation="horizontal"
+      android:rotation="90"
+      android:rotationY="0"
+      android:visibility="invisible">
+
+   <com.pierfrancescosoffritti.androidyoutubeplayer.core.player.views.YouTubePlayerView
+       android:id="@+id/youtube_player_viewcivil"
+       android:layout_width="match_parent"
+       android:layout_height="match_parent"
+       />
+
+
+  </LinearLayout>
+
+  <ImageView
+      android:id="@+id/Library"
+      android:layout_width="194dp"
+      android:layout_height="88dp"
+      android:layout_below="@+id/Civil"
+      android:layout_alignBottom="@+id/Civil"
+      android:layout_alignParentStart="true"
+      android:layout_alignParentEnd="true"
+      android:layout_marginStart="193dp"
+      android:layout_marginTop="511dp"
+      android:layout_marginEnd="24dp"
+      android:layout_marginBottom="-599dp"
+      android:rotation="92"
+      android:rotationX="-21"
+      android:rotationY="-19"
+      app:srcCompat="@drawable/baseline_location_on_24" />
+
+
+  <LinearLayout
+      android:id="@+id/youtube_containerlib"
+      android:layout_width="288dp"
+      android:layout_height="146dp"
+      android:layout_below="@+id/youtube_containercivil"
+      android:layout_alignStart="@+id/Library"
+      android:layout_alignEnd="@+id/Library"
+      android:layout_marginStart="-155dp"
+      android:layout_marginTop="410dp"
+      android:layout_marginEnd="61dp"
+      android:gravity="center_horizontal"
+      android:orientation="horizontal"
+      android:rotation="90"
+      android:visibility="invisible">
+
+   <com.pierfrancescosoffritti.androidyoutubeplayer.core.player.views.YouTubePlayerView
+       android:id="@+id/youtube_player_viewlib"
+       android:layout_width="328dp"
+       android:layout_height="146dp"
+
+       />
+
+
+  </LinearLayout>
+
+  <TextView
+      android:id="@+id/csetext"
+      android:layout_width="87dp"
+      android:layout_height="64dp"
+
+      android:layout_alignParentTop="true"
+      android:layout_alignParentEnd="true"
+      android:layout_centerVertical="true"
+      android:layout_marginStart="-85dp"
+      android:layout_marginTop="208dp"
+      android:layout_marginEnd="29dp"
+      android:layout_marginBottom="303dp"
+      android:rotation="90"
+      android:text="CSE"
+      android:textColor="@color/black"
+      android:textSize="22dp"
+      android:textStyle="bold" />
+
+  <TextView
+      android:id="@+id/civiltext"
+      android:layout_width="87dp"
+      android:layout_height="64dp"
+
+      android:layout_alignParentTop="true"
+      android:layout_alignParentEnd="true"
+      android:layout_centerVertical="true"
+      android:layout_marginStart="-85dp"
+      android:layout_marginTop="342dp"
+      android:layout_marginEnd="19dp"
+      android:layout_marginBottom="303dp"
+      android:rotation="90"
+      android:text="CIVIL"
+      android:textColor="@color/black"
+      android:textSize="22dp"
+      android:textStyle="bold" />
+
+
+  <TextView
+      android:id="@+id/libtext"
+      android:layout_width="wrap_content"
+      android:layout_height="74dp"
+
+      android:layout_alignParentTop="true"
+      android:layout_alignParentEnd="true"
+      android:layout_centerVertical="true"
+      android:layout_marginStart="-85dp"
+      android:layout_marginTop="920dp"
+      android:layout_marginEnd="45dp"
+      android:layout_marginBottom="303dp"
+      android:rotation="90"
+      android:text="LIBRARY"
+      android:textColor="@color/black"
+      android:textSize="22dp"
+      android:textStyle="bold" />
+
+
+ </RelativeLayout>
+
+</ScrollView>
